@@ -1,0 +1,781 @@
+{
+  "target": "https://peperun.imd.site/",
+  "checkedAtUtc": "2026-11-28T22:47:41.845Z",
+  "checks": [
+    {
+      "name": "entry /: HTTP 200 text/html, bytes equal dist",
+      "passed": false,
+      "detail": {
+        "status": 404,
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353",
+        "expected": "b8d7fec00de98beefc608a432977245e5659bc1a33d66001a4ae975f45f67529",
+        "tls": {
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.imd.site",
+          "subjectaltname": "DNS:*.imd.site",
+          "issuer": "Let's Encrypt",
+          "validFrom": "Oct 28 19:45:19 2026 GMT",
+          "validTo": "Jan 26 19:45:18 2027 GMT",
+          "alpn": false
+        }
+      }
+    },
+    {
+      "name": "entry /: CSP header self-only (no unsafe-*, no wildcard hosts) with frame-ancestors 'none'",
+      "passed": false,
+      "detail": {
+        "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self' https: wss:; frame-src https:; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+        "metaCspInBody": false
+      }
+    },
+    {
+      "name": "entry /: asset URLs are relative",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "entry /: paid API and swap policy empty",
+      "passed": false
+    },
+    {
+      "name": "entry /web/: HTTP 200 text/html, bytes equal dist",
+      "passed": false,
+      "detail": {
+        "status": 404,
+        "contentType": "text/html; charset=utf-8",
+        "sha256": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353",
+        "expected": "c3e305addedbe0ca292b9e77a66d58d876ddd64286e5e3e79103493cba03a6b2",
+        "tls": {
+          "authorized": true,
+          "authorizationError": null,
+          "protocol": "TLSv1.3",
+          "subject": "*.imd.site",
+          "subjectaltname": "DNS:*.imd.site",
+          "issuer": "Let's Encrypt",
+          "validFrom": "Oct 28 19:45:19 2026 GMT",
+          "validTo": "Jan 26 19:45:18 2027 GMT",
+          "alpn": false
+        }
+      }
+    },
+    {
+      "name": "entry /web/: CSP header self-only (no unsafe-*, no wildcard hosts) with frame-ancestors 'none'",
+      "passed": false,
+      "detail": {
+        "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; media-src 'self' data: blob: https:; connect-src 'self' https: wss:; frame-src https:; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+        "metaCspInBody": false
+      }
+    },
+    {
+      "name": "entry /web/: asset URLs are relative",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "entry /web/: paid API and swap policy empty",
+      "passed": false
+    },
+    {
+      "name": "manifest: SHA256SUMS digest matches the pinned value",
+      "passed": false,
+      "detail": {
+        "status": 404,
+        "digest": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353",
+        "contentType": "text/html; charset=utf-8"
+      }
+    },
+    {
+      "name": "files: all 71 manifest entries served with identical bytes",
+      "passed": false,
+      "detail": {
+        "count": 71,
+        "mismatches": [
+          {
+            "file": "backend/protocol/vendor/noble-hashes-1.8.0/LICENSE",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "backend/protocol/vendor/noble-hashes-1.8.0/_u64.js",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "backend/protocol/vendor/noble-hashes-1.8.0/sha3.js",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "backend/protocol/vendor/noble-hashes-1.8.0/utils.js",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "deployments/chain-1.json",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "game/course-rng.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "game/engine.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "game/replay-codec.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "index.html",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/backgrounds/backgrounds.json",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/backgrounds/backgrounds.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/characters/character-effects.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/characters/characters-shop.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/characters/characters.json",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/characters/characters.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/logo/apple-touch-icon.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/logo/favicon-32.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/logo/icon-192.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/logo/icon-512.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/logo/logo.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/logo/site.webmanifest",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/logo/social-card.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/music/game-over.ogg",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/music/jackpot.ogg",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/music/manifest.json",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/music/menu.ogg",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/music/neon-rooftops.ogg",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/music/ruined-observatory.ogg",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/music/run.ogg",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/obstacles/obstacles-atlas.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/obstacles/obstacles.json",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/obstacles/obstacles.png",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/sfx/cues.json",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "media/sfx/cues.wav",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "shared/achievements/index.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/css/app.css",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/css/practice.css",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/index.html",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/app/catalog.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/app/config.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/app/gate.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/app/panels.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/app/projections.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/app/share.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/app/ui.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/app/week.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/audio.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/abi.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/api.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/contract.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/index.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/pinned.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/provider.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/purchase.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/runtime.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/vendor/noble-hashes-1.8.0/LICENSE",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/vendor/noble-hashes-1.8.0/_u64.js",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/vendor/noble-hashes-1.8.0/sha3.js",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/chain/vendor/noble-hashes-1.8.0/utils.js",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/controls.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/hud.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/main.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/perf.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/render.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/session.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/storage.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/swap/encode.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/swap/index.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/swap/policy.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/swap/route.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          },
+          {
+            "file": "web/js/swap/swap.mjs",
+            "status": 404,
+            "got": "9f5bdf08734a6beb74e9e73fad6383e3f1988959ae9e430027c89278f1ecc353"
+          }
+        ]
+      }
+    },
+    {
+      "name": "files: module, style, JSON, image and audio MIME types",
+      "passed": false,
+      "detail": [
+        {
+          "file": "backend/protocol/vendor/noble-hashes-1.8.0/_u64.js",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "backend/protocol/vendor/noble-hashes-1.8.0/sha3.js",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "backend/protocol/vendor/noble-hashes-1.8.0/utils.js",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "deployments/chain-1.json",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "game/course-rng.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "game/engine.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "game/replay-codec.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/backgrounds/backgrounds.json",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/backgrounds/backgrounds.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/characters/character-effects.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/characters/characters-shop.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/characters/characters.json",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/characters/characters.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/logo/apple-touch-icon.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/logo/favicon-32.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/logo/icon-192.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/logo/icon-512.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/logo/logo.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/logo/site.webmanifest",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/logo/social-card.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/music/game-over.ogg",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/music/jackpot.ogg",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/music/manifest.json",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/music/menu.ogg",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/music/neon-rooftops.ogg",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/music/ruined-observatory.ogg",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/music/run.ogg",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/obstacles/obstacles-atlas.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/obstacles/obstacles.json",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/obstacles/obstacles.png",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/sfx/cues.json",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "media/sfx/cues.wav",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "shared/achievements/index.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/css/app.css",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/css/practice.css",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/app/catalog.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/app/config.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/app/gate.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/app/panels.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/app/projections.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/app/share.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/app/ui.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/app/week.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/audio.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/abi.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/api.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/contract.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/index.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/pinned.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/provider.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/purchase.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/runtime.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/vendor/noble-hashes-1.8.0/_u64.js",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/vendor/noble-hashes-1.8.0/sha3.js",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/chain/vendor/noble-hashes-1.8.0/utils.js",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/controls.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/hud.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/main.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/perf.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/render.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/session.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/storage.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/swap/encode.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/swap/index.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/swap/policy.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/swap/route.mjs",
+          "contentType": "text/html; charset=utf-8"
+        },
+        {
+          "file": "web/js/swap/swap.mjs",
+          "contentType": "text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "name": "range media/music/run.ogg: HEAD advertises bytes, 206 slice exact, 416 out of bounds",
+      "passed": false,
+      "detail": {
+        "head": 404,
+        "partial": 404,
+        "outOfBounds": 404
+      }
+    },
+    {
+      "name": "range media/sfx/cues.wav: HEAD advertises bytes, 206 slice exact, 416 out of bounds",
+      "passed": false,
+      "detail": {
+        "head": 404,
+        "partial": 404,
+        "outOfBounds": 404
+      }
+    },
+    {
+      "name": "404 /no-such-page: not found and not the app HTML",
+      "passed": true,
+      "detail": {
+        "status": 404,
+        "contentType": "text/html; charset=utf-8"
+      }
+    },
+    {
+      "name": "404 /web/no-such.mjs: not found and not the app HTML",
+      "passed": true,
+      "detail": {
+        "status": 404,
+        "contentType": "text/html; charset=utf-8"
+      }
+    },
+    {
+      "name": "404 /media/music/missing.ogg: not found and not the app HTML",
+      "passed": true,
+      "detail": {
+        "status": 404,
+        "contentType": "text/html; charset=utf-8"
+      }
+    },
+    {
+      "name": "404 /play/: not found and not the app HTML",
+      "passed": true,
+      "detail": {
+        "status": 404,
+        "contentType": "text/html; charset=utf-8"
+      }
+    }
+  ],
+  "passed": 6,
+  "failed": 11
+}

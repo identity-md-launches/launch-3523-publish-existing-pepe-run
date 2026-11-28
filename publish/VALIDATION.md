@@ -2,7 +2,7 @@
 
 This is the worker's own record from 2026-11-28 (UTC). The results have not been independently
 certified. The publication result and handoff are in [PUBLICATION.md](PUBLICATION.md) and
-[`artifacts/publication-result.json`](../artifacts/publication-result.json).
+[`publication-result.json`](publication-result.json).
 
 ## 1. Scope and assumptions
 
@@ -10,7 +10,7 @@ certified. The publication result and handoff are in [PUBLICATION.md](PUBLICATIO
   `https://github.com/identity-md-launches/launch-3521-publish-free-play-pepe-run` @
   `f74a1295e5d9c5b0948253fded6eedbc7d13aa05`. Its tree was copied here byte for byte with `git archive`.
   This delivery adds or changes only: `publish/http-check.mjs`, `publish/PUBLICATION.md`, this
-  file, `artifacts/*.json`, the publishing section of `README.md`, the header of `DESIGN.md`, and
+  file, `publish/publication-result.json` and `publish/http-check-live-prepublication.json` (copies in `artifacts/`), the publishing section of `README.md`, the header of `DESIGN.md`, and
   `.gitignore`, which no longer ignores `/dist/` so the export is committed. None of these is a
   build input. A rebuild after the changes reproduced the same `SHA256SUMS`.
 - **Export:** `dist/`, 71 public files plus `SHA256SUMS`, 1,712,595 bytes. The entries are
@@ -48,7 +48,7 @@ certified. The publication result and handoff are in [PUBLICATION.md](PUBLICATIO
 | `node publish/play-check.mjs <shim> dist <out>` | 30/30 passed, Chromium 156.0.8078.4 headless shell. Profiles: desktop 1440×900 (click, Space, ↓) and phone 390×844 at DPR 3 with `hasTouch` (tap ▲ JUMP, CDP touch hold on ▼ DUCK). It covers no wallet request on load or reload, paid controls disabled, first-screen layout, no overflow, music after pressing Sound, SFX cues in play, a collision ending the run with a score, the best surviving a reload, no console errors, no failed or third-party requests. |
 | scratch supplementary check | 9/9 passed. `speedAt` rises 7000 → 9500 → 18000 mm/s with distance. In-browser speed rises during a run at both `/` and `/web/` (7000 → 7363). The logo loads with no errors. After death, `peperun.practice.v1` and `peperun.achievements.v1` (`first-finish`, `localOnly: true`, reward `none`) are stored. Only same-origin GETs: 50 requests, no POST or API. |
 | scratch keyboard check (reduced motion) | Focus starts on **Play practice**. Enter starts a run, P pauses and focus moves to **Resume**. Tab order: DUCK → JUMP → Reset → Share → Equip Classic → Check swap status → swap fields. The focus ring is a solid 2px gold. 320 wide: no horizontal overflow. |
-| Live probe `node publish/http-check.mjs https://peperun.imd.site/` | 6 passed, 11 failed at 2026-11-28T22:27:48Z: site not yet published (HTTP 404 "No such site"). TLS 1.3 `*.imd.site` was valid. Evidence: `artifacts/http-check-live-prepublication.json`. |
+| Live probe `node publish/http-check.mjs https://peperun.imd.site/` | 6 passed, 11 failed at 2026-11-28T22:27:48Z and again at 2026-11-28T22:47:41Z (this revision): site not yet published (HTTP 404 "No such site"). TLS 1.3 `*.imd.site` was valid. Evidence: `publish/http-check-live-prepublication.json`. |
 
 The Chromium host needed system libraries (`libnss3`, `libgbm1`, …). They were extracted from
 Ubuntu packages into the temp directory and loaded with `LD_LIBRARY_PATH`. Nothing was installed system-wide.
@@ -86,6 +86,9 @@ stage with **Play practice** and its key hint, and the ▼ DUCK / ▲ JUMP pad.
 | 4 | LOW | `web/css/practice.css` | 9 font sizes against a bar of 6. |
 | 5 | LOW | `web/css/practice.css:58` | `.hud dt` uses uppercase via CSS. The probe's "eyebrow" hits are HUD readouts and the key hint, not kickers above headings. |
 | 6 | LOW | `web/index.html:172` | `Seed: —` placeholder before the first run. |
+| 7 | MEDIUM | `web/css/practice.css:59` | Revision review: at 320 wide the HUD truncates `0.0 m/s` and a long best with an ellipsis. Reproduced in source. |
+| 8 | LOW | `web/js/controls.mjs:90-103` | Revision review: `M` is ignored while a button has focus, including initial focus. Reproduced in source. |
+| — | — | — | Behaviour defects reported in the revision (cross-tab record overwrite, reset clearing achievements, unreachable *Royal return* in practice, network-switch request with an empty paid API, share before any run) are listed in PUBLICATION.md section 5a. |
 | — | n/a | `#playfield` fallback text | The probe's overlap is the canvas fallback text under the overlay. It renders only without canvas support. False positive. |
 
 ## 5. Completion
@@ -95,4 +98,5 @@ stage with **Play practice** and its key hint, and the ▼ DUCK / ▲ JUMP pad.
 checked in Chromium. **Publication is not established.** At the check time the exact hostname
 was unbound (404 "No such site"). There is no release identifier or receipt, and post-publication
 checks are outstanding. **Not tested:** Firefox, WebKit, physical iOS/Android, human listening,
-screen readers, native zoom. **Unmet by design:** og tags (finding 1), because the brief pins the bytes.
+screen readers, native zoom. **Unmet by design:** og tags (finding 1) and the defects in PUBLICATION.md section 5a, because the brief pins the bytes.
+**Distribution clearance:** unconfirmed for the artwork, Pepe branding and soundtrack. The requester or rights holder must approve before public release (PUBLICATION.md section 1).

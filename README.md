@@ -90,7 +90,8 @@ commit `f74a1295e5d9c5b0948253fded6eedbc7d13aa05` of
 committed `dist/`, mounted at the domain root (`/` and `/web/`). The host serves those bytes and
 does not rebuild. The publication result and host contract are in
 [publish/PUBLICATION.md](publish/PUBLICATION.md) and
-[artifacts/publication-result.json](artifacts/publication-result.json). Checks and the design
+[publish/publication-result.json](publish/publication-result.json).
+Distribution clearance for the artwork, Pepe branding and soundtrack is unconfirmed. The rights holder must approve before public release. Checks and the design
 review are in [publish/VALIDATION.md](publish/VALIDATION.md); design tokens are in [DESIGN.md](DESIGN.md).
 
 **Install.** You need Node.js 22.13 or later. The project has no npm dependencies

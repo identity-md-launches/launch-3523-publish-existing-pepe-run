@@ -1,0 +1,82 @@
+{
+  "schema": "peperun.publication-result.v1",
+  "status": "pre-publication",
+  "statusDetail": "Handed off, not live. The exact hostname answered TLS but had no site bound (HTTP 404 \"No such site\"). No publisher receipt exists yet.",
+  "exactUrl": "https://peperun.imd.site/",
+  "entries": ["https://peperun.imd.site/", "https://peperun.imd.site/web/"],
+  "hostnameSubstitution": false,
+  "mount": "contents of the committed dist/ at the domain root",
+  "source": {
+    "repository": "https://github.com/identity-md-launches/launch-3521-publish-free-play-pepe-run",
+    "commit": "f74a1295e5d9c5b0948253fded6eedbc7d13aa05",
+    "copy": "tree copied byte for byte; dist/ unchanged"
+  },
+  "manifest": {
+    "path": "dist/SHA256SUMS",
+    "sha256": "f30483fd0b9bfea8c13695f71b351200766b8cb1be7f1987438dfbbf2b6e531a",
+    "matchesBrief": true,
+    "listedFiles": 71,
+    "localVerification": "71/71 OK with (cd dist && sha256sum -c SHA256SUMS)",
+    "publicBytes": 1712595,
+    "entrySha256": {
+      "index.html": "b8d7fec00de98beefc608a432977245e5659bc1a33d66001a4ae975f45f67529",
+      "web/index.html": "c3e305addedbe0ca292b9e77a66d58d876ddd64286e5e3e79103493cba03a6b2"
+    }
+  },
+  "releaseIdentifier": null,
+  "releaseIdentifierNote": "Pending the publisher receipt. The IMD plane pins and binds the committed export after this job.",
+  "publisherReceipt": null,
+  "binding": {
+    "hostname": "peperun.imd.site",
+    "state": "unbound",
+    "failure": "No site is bound to the exact hostname. Repair in place by binding this export to this hostname. Do not use a different hostname."
+  },
+  "distributionClearance": {
+    "state": "unconfirmed",
+    "statement": "Unconfirmed. The rights holder must provide approval for the existing artwork, Pepe branding and soundtrack before public release.",
+    "suppliedBy": "requester or rights holder",
+    "records": [
+      "media/logo/PROVENANCE.md#cost-and-rights",
+      "media/backgrounds/README.md#provenance-and-rights",
+      "media/backgrounds/provenance.json",
+      "media/music/README.md#provenance-and-rights"
+    ]
+  },
+  "prePublicationLiveProbe": {
+    "checkedAtUtc": "2026-11-28T22:47:41.845Z",
+    "command": "node publish/http-check.mjs https://peperun.imd.site/ artifacts/http-check-live-prepublication.json",
+    "evidence": "publish/http-check-live-prepublication.json",
+    "summary": "6 passed, 11 failed (site not published)",
+    "tls": {
+      "authorized": true,
+      "protocol": "TLSv1.3",
+      "subject": "*.imd.site",
+      "subjectAltName": "DNS:*.imd.site",
+      "issuer": "Let's Encrypt",
+      "validFrom": "Oct 28 19:45:19 2026 GMT",
+      "validTo": "Jan 26 19:45:18 2027 GMT"
+    },
+    "responses": {
+      "/": { "status": 404, "contentType": "text/html; charset=utf-8", "body": "No such site" },
+      "/web/": { "status": 404, "contentType": "text/html; charset=utf-8", "body": "No such site" },
+      "/SHA256SUMS": { "status": 404 }
+    },
+    "allFileComparison": "0/71 served; every listed path returned 404",
+    "audioRanges": "media/music/run.ogg and media/sfx/cues.wav returned 404 for HEAD, range and out-of-range requests",
+    "genuine404": "4/4 missing paths returned 404 and not the app HTML (host default page)"
+  },
+  "localChecks": {
+    "httpContract": { "command": "node publish/http-check.mjs dist", "checkedAtUtc": "2026-11-28T22:47:41.775Z", "result": "17 passed, 0 failed", "covers": "both entries 200 with exact bytes, CSP, relative URLs, empty paid API and swap policy, manifest digest, 71-file comparison, MIME, 206/416 ranges on run.ogg and cues.wav, four genuine 404s" },
+    "gameplay": { "command": "node publish/play-check.mjs <playwright> dist <out>", "recordedUtcDate": "2026-11-28", "result": "30 passed, 0 failed", "browser": "Chromium 156.0.8078.4 headless shell", "profiles": ["desktop 1440x900, keyboard and mouse", "phone 390x844 DPR 3, touch"], "note": "Run in the previous round. dist/ is byte-identical since then, so it was not re-run in this revision." },
+    "untested": ["Firefox", "WebKit/Safari", "physical iOS and Android devices", "listening by a person", "screen readers", "native 200% zoom"]
+  },
+  "postPublicationChecks": null,
+  "postPublicationChecksNote": "Not run: there is no live release. After the receipt, run publish/http-check.mjs and publish/play-check.mjs against https://peperun.imd.site/ and fill this record with the receipt's release identifier and results.",
+  "knownDefectsInPinnedRevision": "publish/PUBLICATION.md section 5a",
+  "recordCopies": ["publish/publication-result.json (tracked)", "artifacts/publication-result.json (excluded from Git on the worker machine)"],
+  "incrementalCost": {
+    "incurred": 0,
+    "currency": "USD",
+    "detail": "No publishing, binding, clearance or paid command was run. No additional charge was requested or incurred. Publication uses the goal's single prepaid website allocation."
+  }
+}
