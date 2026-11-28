@@ -1,0 +1,16 @@
+{
+  "schema": "peperun.deployment-config/1",
+  "chainId": 1,
+  "token": {
+    "address": "0xD34a99Bc0f67aE1bbd63C660e6d0b0dd03E263B7"
+  },
+  "roles": {
+    "admissionAuthority": null,
+    "scoreAuthority": null,
+    "replayVerifier": null
+  },
+  "deployed": {
+    "RunArcade": null,
+    "RunVerifier": null
+  }
+}
